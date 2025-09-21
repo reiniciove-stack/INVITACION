@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis 15 Años - Jonairis</title>
+    
+    <!-- Tailwind CSS (Framework para diseño profesional) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts (Para las letras elegantes) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons (Para los íconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Asignación de fuentes personalizadas */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fdf8f8; /* Color de fondo muy suave */
+        }
+        .font-great-vibes {
+            font-family: 'Great Vibes', cursive;
+        }
+        
+        /* Estilo para el fondo del encabezado con imagen y superposición */
+        .hero-bg {
+            /* IMAGEN ALOJADA EN INTERNET PARA QUE TODOS PUEDAN VERLA */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://i.postimg.cc/V6dtDBXp/MG-5939.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* Estilos para el contador */
+        .countdown-item {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 0.75rem;
+            padding: 1rem;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        /* Animación de entrada para las secciones */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Paleta de colores Vinotinto */
+        .bg-vinotinto-dark { background-color: #5a0a1a; }
+        .bg-vinotinto-light { background-color: #8c1c2a; }
+        .text-vinotinto { color: #5a0a1a; }
+        .hover\:bg-vinotinto-darker:hover { background-color: #4a0815; }
+        .border-vinotinto { border-color: #5a0a1a; }
+    </style>
+</head>
+<body class="text-gray-700">
+
+    <!-- Sección de Bienvenida (Pantalla Completa) -->
+    <header class="hero-bg h-screen flex flex-col items-center justify-center text-white text-center p-4">
+        <h1 class="font-great-vibes text-7xl md:text-9xl text-shadow-lg reveal active">Jonairis</h1>
+        <p class="text-2xl md:text-4xl tracking-widest mt-4 reveal active" style="animation-delay: 0.2s;">Mis 15 Años</p>
+        <div class="absolute bottom-10 animate-bounce">
+            <i class="fa-solid fa-chevron-down text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="container mx-auto px-4 py-16">
+
+        <!-- Sección Contador -->
+        <section id="contador" class="text-center mb-20">
+            <h2 class="font-great-vibes text-5xl md:text-6xl text-vinotinto mb-4 reveal">¡La gran noche se acerca!</h2>
+            <p class="text-lg mb-8 reveal">Faltan...</p>
+            <div id="countdown" class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl mx-auto p-6 rounded-2xl bg-vinotinto-dark text-white shadow-xl reveal">
+                <div class="countdown-item text-center">
+                    <p id="dias" class="text-4xl font-bold">00</p>
+                    <span class="text-sm">Días</span>
+                </div>
+                <div class="countdown-item text-center">
+                    <p id="horas" class="text-4xl font-bold">00</p>
+                    <span class="text-sm">Horas</span>
+                </div>
+                <div class="countdown-item text-center">
+                    <p id="minutos" class="text-4xl font-bold">00</p>
+                    <span class="text-sm">Minutos</span>
+                </div>
+                <div class="countdown-item text-center">
+                    <p id="segundos" class="text-4xl font-bold">00</p>
+                    <span class="text-sm">Segundos</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Invitación -->
+        <section class="text-center max-w-3xl mx-auto mb-20 reveal">
+            <i class="fa-solid fa-heart text-vinotinto text-4xl mb-6"></i>
+            <p class="text-lg leading-relaxed mb-4">
+                "Hay momentos en la vida que son especiales por sí solos. Compartirlos con las personas que quieres los convierte en momentos inolvidables."
+            </p>
+            <p class="text-lg font-semibold">Con la bendición de Dios y mis padres:</p>
+            <p class="text-xl my-4">Jonathan Perdomo y Jeniree Cadenas</p>
+            <p class="text-lg">Tengo el placer de invitarte a celebrar mis quince años.</p>
+            <h3 class="font-great-vibes text-6xl text-vinotinto my-6">Jonairis Yosmar</h3>
+            <p class="font-light">Perdomo Cadenas</p>
+        </section>
+
+        <!-- Secciones de Lugar y Regalo -->
+        <section class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto text-center mb-20">
+            <!-- Celebración -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg reveal">
+                <i class="fa-solid fa-champagne-glasses text-vinotinto text-4xl mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-2">Celebración</h3>
+                <p class="text-lg">Te espero el <strong>27 de Septiembre</strong> en la</p>
+                <p class="font-bold text-xl my-2">Calle Moral y Luces, casa #9</p>
+                <p>A las 9:00 PM</p>
+                 <a href="https://www.google.com/maps/search/?api=1&query=Calle+Moral+y+Luces,+Maracay" target="_blank" class="mt-4 inline-block bg-vinotinto-light text-white px-6 py-2 rounded-full hover:bg-vinotinto-dark hover\:bg-vinotinto-darker transition duration-300">
+                    <i class="fa-solid fa-map-marker-alt mr-2"></i>Ver Ubicación
+                </a>
+            </div>
+            <!-- Regalo -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg reveal">
+               <i class="fa-solid fa-gift text-vinotinto text-4xl mb-4"></i>
+               <h3 class="text-2xl font-semibold mb-2">Sugerencia de Regalo</h3>
+               <p class="text-xl">Lluvia de Sobre o Regalos</p>
+           </div>
+        </section>
+
+        <!-- Confirmar Asistencia -->
+        <section class="text-center max-w-3xl mx-auto mb-20 reveal">
+            <h2 class="font-great-vibes text-5xl md:text-6xl text-vinotinto mb-6">Confirmar Asistencia</h2>
+            <p class="text-lg mb-6">Tu presencia es el mejor regalo, pero por favor confirma tu asistencia para que esta noche sea perfecta.</p>
+            <a href="https://api.whatsapp.com/send?phone=584243628582&text=¡Hola!%20Confirmo%20mi%20asistencia%20a%20los%2015%20de%20Jonairis.%20Mi%20nombre%20es:" target="_blank" class="inline-block bg-green-500 text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-green-600 transition duration-300 shadow-lg">
+                <i class="fab fa-whatsapp mr-3"></i>Confirmar por WhatsApp
+            </a>
+            <p class="mt-4 text-sm text-gray-500">Por favor, confirma antes del 20 de Septiembre.</p>
+        </section>
+
+        <!-- Galería de Fotos -->
+        <section class="text-center max-w-5xl mx-auto mb-16 reveal">
+             <h2 class="font-great-vibes text-5xl md:text-6xl text-vinotinto mb-8">Galería de Fotos</h2>
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                 <!-- IMÁGENES ALOJADAS EN INTERNET -->
+                 <img src="https://i.postimg.cc/V6dtDBXp/MG-5939.jpg" alt="Foto de Jonairis 1" class="rounded-lg shadow-md hover:scale-105 transition-transform duration-300 w-full h-auto object-cover">
+                 <img src="https://i.postimg.cc/vHd1Vd2p/MG-5948.jpg" alt="Foto de Jonairis 2" class="rounded-lg shadow-md hover:scale-105 transition-transform duration-300 w-full h-auto object-cover">
+             </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="text-center py-16 bg-vinotinto-dark text-white">
+        <h2 class="font-great-vibes text-6xl reveal">¡Te espero!</h2>
+    </footer>
+
+    <!-- Botón de Música -->
+    <button id="music-toggle" class="fixed bottom-4 right-4 bg-vinotinto-light text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center z-50">
+        <i id="music-icon" class="fa-solid fa-play"></i>
+    </button>
+    <audio id="background-music" loop src="https://cdn.pixabay.com/download/audio/2022/11/17/audio_85013a7ada.mp3"></audio>
+
+
+    <script>
+        // --- SCRIPT DEL CONTADOR ---
+        const countdownElement = document.getElementById('countdown');
+        const diasEl = document.getElementById('dias');
+        const horasEl = document.getElementById('horas');
+        const minutosEl = document.getElementById('minutos');
+        const segundosEl = document.getElementById('segundos');
+
+        function getNextSeptember27() {
+            const now = new Date();
+            let year = now.getFullYear();
+            // La fecha de la fiesta es el 27 de Septiembre a las 9:00 PM.
+            const partyDate = new Date(`September 27, ${year} 21:00:00`);
+            
+            // Si la fecha actual ya pasó la fiesta de este año, apunta al próximo año.
+            if (now > partyDate) {
+                year++;
+            }
+            return new Date(`September 27, ${year} 21:00:00`);
+        }
+        
+        const fechaFiesta = getNextSeptember27();
+
+        function actualizarContador() {
+            const ahora = new Date().getTime();
+            const distancia = fechaFiesta - ahora;
+
+            if (distancia < 0) {
+                countdownElement.innerHTML = '<p class="col-span-full text-2xl font-bold">¡El gran día ha llegado!</p>';
+                clearInterval(intervalo);
+                return;
+            }
+
+            const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+            const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+            const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+            diasEl.innerText = dias.toString().padStart(2, '0');
+            horasEl.innerText = horas.toString().padStart(2, '0');
+            minutosEl.innerText = minutos.toString().padStart(2, '0');
+            segundosEl.innerText = segundos.toString().padStart(2, '0');
+        }
+
+        const intervalo = setInterval(actualizarContador, 1000);
+        actualizarContador();
+
+        // --- SCRIPT PARA ANIMACIONES AL HACER SCROLL ---
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => {
+            observer.observe(el);
+        });
+
+        // --- SCRIPT PARA LA MÚSICA ---
+        const musicToggle = document.getElementById('music-toggle');
+        const musicIcon = document.getElementById('music-icon');
+        const backgroundMusic = document.getElementById('background-music');
+        let isPlaying = false;
+
+        musicToggle.addEventListener('click', () => {
+            if (isPlaying) {
+                backgroundMusic.pause();
+                musicIcon.classList.remove('fa-pause');
+                musicIcon.classList.add('fa-play');
+            } else {
+                backgroundMusic.play().catch(error => {
+                    console.log("La reproducción automática fue bloqueada. El usuario debe interactuar con la página primero.");
+                });
+                musicIcon.classList.remove('fa-play');
+                musicIcon.classList.add('fa-pause');
+            }
+            isPlaying = !isPlaying;
+        });
+
+    </script>
+
+</body>
+</html>
